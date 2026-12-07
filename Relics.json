@@ -1252,32 +1252,32 @@
     "vaulted": true,
     "items": [
       {
+        "name": "Burston Prime Receiver",
+        "url_name": "burston_prime_receiver",
+        "rarity": "Common",
+        "chance": 25.33
+      },
+      {
+        "name": "Epitaph Prime Blueprint",
+        "url_name": "epitaph_prime_blueprint",
+        "rarity": "Common",
+        "chance": 25.33
+      },
+      {
         "name": "Forma Blueprint",
         "url_name": "forma_blueprint",
         "rarity": "Common",
         "chance": 25.33
       },
       {
-        "name": "Burston Prime Stock",
-        "url_name": "burston_prime_stock",
-        "rarity": "Common",
-        "chance": 25.33
-      },
-      {
-        "name": "Nami Skyla Prime Handle",
-        "url_name": "nami_skyla_prime_handle",
-        "rarity": "Common",
-        "chance": 25.33
-      },
-      {
-        "name": "Nautilus Prime Systems",
-        "url_name": "nautilus_prime_systems",
+        "name": "Ballistica Prime String",
+        "url_name": "ballistica_prime_string",
         "rarity": "Uncommon",
         "chance": 11
       },
       {
-        "name": "Sevagoth Prime Chassis Blueprint",
-        "url_name": "sevagoth_prime_chassis_blueprint",
+        "name": "Ballistica Prime Upper Limb",
+        "url_name": "ballistica_prime_upper_limb",
         "rarity": "Uncommon",
         "chance": 11
       },
@@ -1510,32 +1510,32 @@
     "vaulted": true,
     "items": [
       {
+        "name": "Burston Prime Stock",
+        "url_name": "burston_prime_stock",
+        "rarity": "Common",
+        "chance": 25.33
+      },
+      {
         "name": "Forma Blueprint",
         "url_name": "forma_blueprint",
         "rarity": "Common",
         "chance": 25.33
       },
       {
-        "name": "Nautilus Prime Blueprint",
-        "url_name": "nautilus_prime_blueprint",
+        "name": "Nautilus Prime Carapace",
+        "url_name": "nautilus_prime_carapace",
         "rarity": "Common",
         "chance": 25.33
       },
       {
-        "name": "Burston Prime Blueprint",
-        "url_name": "burston_prime_blueprint",
-        "rarity": "Common",
-        "chance": 25.33
-      },
-      {
-        "name": "Sevagoth Prime Systems Blueprint",
-        "url_name": "sevagoth_prime_systems_blueprint",
+        "name": "Burston Prime Barrel",
+        "url_name": "burston_prime_barrel",
         "rarity": "Uncommon",
         "chance": 11
       },
       {
-        "name": "Epitaph Prime Barrel",
-        "url_name": "epitaph_prime_barrel",
+        "name": "Nami Skyla Prime Handle",
+        "url_name": "nami_skyla_prime_handle",
         "rarity": "Uncommon",
         "chance": 11
       },
@@ -2806,26 +2806,26 @@
         "chance": 25.33
       },
       {
+        "name": "Nami Skyla Prime Blueprint",
+        "url_name": "nami_skyla_prime_blueprint",
+        "rarity": "Common",
+        "chance": 25.33
+      },
+      {
         "name": "Sevagoth Prime Neuroptics Blueprint",
         "url_name": "sevagoth_prime_neuroptics_blueprint",
         "rarity": "Common",
         "chance": 25.33
       },
       {
-        "name": "Bronco Prime Receiver",
-        "url_name": "bronco_prime_receiver",
-        "rarity": "Common",
-        "chance": 25.33
-      },
-      {
-        "name": "Hydroid Prime Neuroptics Blueprint",
-        "url_name": "hydroid_prime_neuroptics_blueprint",
+        "name": "Hydroid Prime Blueprint",
+        "url_name": "hydroid_prime_blueprint",
         "rarity": "Uncommon",
         "chance": 11
       },
       {
-        "name": "Ballistica Prime Lower Limb",
-        "url_name": "ballistica_prime_lower_limb",
+        "name": "Nautilus Prime Systems",
+        "url_name": "nautilus_prime_systems",
         "rarity": "Uncommon",
         "chance": 11
       },
@@ -5294,6 +5294,12 @@
     "vaulted": true,
     "items": [
       {
+        "name": "Bronco Prime Blueprint",
+        "url_name": "bronco_prime_blueprint",
+        "rarity": "Common",
+        "chance": 25.33
+      },
+      {
         "name": "Forma Blueprint",
         "url_name": "forma_blueprint",
         "rarity": "Common",
@@ -5302,12 +5308,6 @@
       {
         "name": "Hydroid Prime Chassis Blueprint",
         "url_name": "hydroid_prime_chassis_blueprint",
-        "rarity": "Common",
-        "chance": 25.33
-      },
-      {
-        "name": "Bronco Prime Blueprint",
-        "url_name": "bronco_prime_blueprint",
         "rarity": "Common",
         "chance": 25.33
       },
@@ -8992,38 +8992,38 @@
     "vaulted": true,
     "items": [
       {
+        "name": "Burston Prime Blueprint",
+        "url_name": "burston_prime_blueprint",
+        "rarity": "Common",
+        "chance": 25.33
+      },
+      {
         "name": "Forma Blueprint",
         "url_name": "forma_blueprint",
         "rarity": "Common",
         "chance": 25.33
       },
       {
-        "name": "Epitaph Prime Blueprint",
-        "url_name": "epitaph_prime_blueprint",
+        "name": "Sevagoth Prime Systems Blueprint",
+        "url_name": "sevagoth_prime_systems_blueprint",
         "rarity": "Common",
         "chance": 25.33
       },
       {
-        "name": "Ballistica Prime String",
-        "url_name": "ballistica_prime_string",
-        "rarity": "Common",
-        "chance": 25.33
-      },
-      {
-        "name": "Burston Prime Barrel",
-        "url_name": "burston_prime_barrel",
+        "name": "Ballistica Prime Receiver",
+        "url_name": "ballistica_prime_receiver",
         "rarity": "Uncommon",
         "chance": 11
       },
       {
-        "name": "Nami Skyla Prime Blueprint",
-        "url_name": "nami_skyla_prime_blueprint",
+        "name": "Hydroid Prime Neuroptics Blueprint",
+        "url_name": "hydroid_prime_neuroptics_blueprint",
         "rarity": "Uncommon",
         "chance": 11
       },
       {
-        "name": "Nautilus Prime Cerebrum",
-        "url_name": "nautilus_prime_cerebrum",
+        "name": "Nautilus Prime Blueprint",
+        "url_name": "nautilus_prime_blueprint",
         "rarity": "Rare",
         "chance": 2
       }
@@ -31063,38 +31063,38 @@
     "vaulted": true,
     "items": [
       {
+        "name": "Ballistica Prime Lower Limb",
+        "url_name": "ballistica_prime_lower_limb",
+        "rarity": "Common",
+        "chance": 25.33
+      },
+      {
+        "name": "Bronco Prime Receiver",
+        "url_name": "bronco_prime_receiver",
+        "rarity": "Common",
+        "chance": 25.33
+      },
+      {
         "name": "Forma Blueprint",
         "url_name": "forma_blueprint",
         "rarity": "Common",
         "chance": 25.33
       },
       {
-        "name": "Ballistica Prime Receiver",
-        "url_name": "ballistica_prime_receiver",
-        "rarity": "Common",
-        "chance": 25.33
-      },
-      {
-        "name": "Burston Prime Receiver",
-        "url_name": "burston_prime_receiver",
-        "rarity": "Common",
-        "chance": 25.33
-      },
-      {
-        "name": "Bronco Prime Barrel",
-        "url_name": "bronco_prime_barrel",
-        "rarity": "Uncommon",
-        "chance": 11
-      },
-      {
-        "name": "Hydroid Prime Blueprint",
-        "url_name": "hydroid_prime_blueprint",
+        "name": "Epitaph Prime Barrel",
+        "url_name": "epitaph_prime_barrel",
         "rarity": "Uncommon",
         "chance": 11
       },
       {
         "name": "Sevagoth Prime Blueprint",
         "url_name": "sevagoth_prime_blueprint",
+        "rarity": "Uncommon",
+        "chance": 11
+      },
+      {
+        "name": "Sevagoth Prime Chassis Blueprint",
+        "url_name": "sevagoth_prime_chassis_blueprint",
         "rarity": "Rare",
         "chance": 2
       }
