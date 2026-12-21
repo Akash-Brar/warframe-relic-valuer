@@ -29171,14 +29171,14 @@
     "vaulted": false,
     "items": [
       {
-        "name": "Odonata Prime Blueprint",
-        "url_name": "odonata_prime_blueprint",
+        "name": "Odonata Prime Systems Blueprint",
+        "url_name": "odonata_prime_systems_blueprint",
         "rarity": "Common",
         "chance": 25.33
       },
       {
-        "name": "Ember Prime Chassis",
-        "url_name": "ember_prime_chassis",
+        "name": "Ember Prime Chassis Blueprint",
+        "url_name": "ember_prime_chassis_blueprint",
         "rarity": "Common",
         "chance": 25.33
       },
