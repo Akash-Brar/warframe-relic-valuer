@@ -10724,8 +10724,8 @@
         "chance": 25.33
       },
       {
-        "name": "Vadarya Stock",
-        "url_name": "vadarya_stock",
+        "name": "Vadarya Prime Stock",
+        "url_name": "vadarya_prime_stock",
         "rarity": "Common",
         "chance": 25.33
       },
@@ -16615,8 +16615,8 @@
     "vaulted": false,
     "items": [
       {
-        "name": "Burston Prime Barrel",
-        "url_name": "burston_prime_barrel",
+        "name": "Braton Prime Barrel",
+        "url_name": "braton_prime_barrel",
         "rarity": "Common",
         "chance": 25.33
       },
@@ -30387,8 +30387,8 @@
         "chance": 25.33
       },
       {
-        "name": "Burston Prime Receiver",
-        "url_name": "burston_prime_receiver",
+        "name": "Burston Prime Blueprint",
+        "url_name": "burston_prime_blueprint",
         "rarity": "Common",
         "chance": 25.33
       },
@@ -35123,8 +35123,8 @@
         "chance": 25.33
       },
       {
-        "name": "Acceltra Prime Blueprint",
-        "url_name": "acceltra_prime_blueprint",
+        "name": "Acceltra Prime Receiver",
+        "url_name": "acceltra_prime_receiver",
         "rarity": "Uncommon",
         "chance": 11
       },
